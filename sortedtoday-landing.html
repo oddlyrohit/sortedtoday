@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Plumber & Electrician | Sorted Today - Cranbourne, Pakenham, Clyde</title>
+    <meta name="description" content="Emergency plumbing & electrical services in Cranbourne, Pakenham, Clyde. Blocked drains, burst pipes, power outages sorted today. Call now for immediate help.">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 60px 20px 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"><path d="M1200 120L0 16.48 0 0 1200 0 1200 120z" fill="%23ffffff" fill-opacity="0.05"/></svg>') bottom center no-repeat;
+            background-size: cover;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .emergency-badge {
+            display: inline-block;
+            background: #ff3b3b;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 25px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 20px;
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            margin-bottom: 15px;
+            font-weight: 400;
+            opacity: 0.95;
+        }
+
+        .service-areas {
+            font-size: 16px;
+            opacity: 0.85;
+            margin-bottom: 40px;
+        }
+
+        /* Emergency Form Card */
+        .form-container {
+            max-width: 600px;
+            margin: -40px auto 60px;
+            position: relative;
+            z-index: 10;
+            padding: 0 20px;
+        }
+
+        .form-card {
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+        }
+
+        .form-card h2 {
+            color: #1e3c72;
+            margin-bottom: 25px;
+            font-size: 28px;
+            text-align: center;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 15px;
+        }
+
+        .required {
+            color: #ff3b3b;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 14px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border-color 0.3s;
+            font-family: inherit;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #2a5298;
+        }
+
+        textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .radio-option {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .radio-option input[type="radio"] {
+            display: none;
+        }
+
+        .radio-label {
+            display: block;
+            padding: 20px;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: center;
+        }
+
+        .radio-option input[type="radio"]:checked + .radio-label {
+            border-color: #2a5298;
+            background: #f0f5ff;
+        }
+
+        .radio-label-title {
+            font-weight: 600;
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #1e3c72;
+        }
+
+        .radio-label-desc {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #ff3b3b 0%, #ff5757 100%);
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 10px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(255, 59, 59, 0.3);
+        }
+
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+
+        .privacy-note {
+            font-size: 13px;
+            color: #666;
+            text-align: center;
+            margin-top: 15px;
+            line-height: 1.4;
+        }
+
+        /* Benefits Section */
+        .benefits {
+            background: #f8f9fa;
+            padding: 60px 20px;
+        }
+
+        .benefits-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .benefits h2 {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: #1e3c72;
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .benefit-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .benefit-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .benefit-card h3 {
+            font-size: 22px;
+            margin-bottom: 12px;
+            color: #1e3c72;
+        }
+
+        .benefit-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Trust Section */
+        .trust-section {
+            background: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .trust-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .trust-section h2 {
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #1e3c72;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .trust-badge {
+            text-align: center;
+        }
+
+        .trust-badge-icon {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        .trust-badge-text {
+            font-weight: 600;
+            color: #333;
+        }
+
+        /* Footer */
+        footer {
+            background: #1e3c72;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-areas {
+            margin: 20px 0;
+            font-size: 14px;
+            opacity: 0.85;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+
+            .hero-subtitle {
+                font-size: 20px;
+            }
+
+            .form-card {
+                padding: 30px 20px;
+            }
+
+            .radio-group {
+                flex-direction: column;
+            }
+
+            .radio-option {
+                min-width: 100%;
+            }
+
+            .benefits-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Success Message */
+        .success-message {
+            display: none;
+            background: #d4edda;
+            border: 2px solid #28a745;
+            color: #155724;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        .success-message.show {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="emergency-badge">🚨 EMERGENCY SERVICE AVAILABLE 24/7</div>
+            <h1>Emergency Sorted Today</h1>
+            <p class="hero-subtitle">Fast, Reliable Emergency Plumbers & Electricians</p>
+            <p class="service-areas">Serving Cranbourne | Clyde | Pakenham | Lyndhurst | Narre Warren | Officer | Berwick</p>
+        </div>
+    </section>
+
+    <!-- Emergency Request Form -->
+    <div class="form-container">
+        <div class="form-card">
+            <h2>Get Help Now - We'll Call You Back in 5 Minutes</h2>
+            
+            <div id="successMessage" class="success-message">
+                ✓ Request received! We're calling you now to confirm details.
+            </div>
+
+            <form id="emergencyForm">
+                <!-- Emergency Type -->
+                <div class="form-group">
+                    <label>What's Your Emergency? <span class="required">*</span></label>
+                    <div class="radio-group">
+                        <div class="radio-option">
+                            <input type="radio" id="plumbing" name="emergencyType" value="plumbing" required>
+                            <label for="plumbing" class="radio-label">
+                                <div class="radio-label-title">🚰 Plumbing</div>
+                                <div class="radio-label-desc">Blocked drain/toilet, burst pipe, water leak, no hot water</div>
+                            </label>
+                        </div>
+                        <div class="radio-option">
+                            <input type="radio" id="electrical" name="emergencyType" value="electrical" required>
+                            <label for="electrical" class="radio-label">
+                                <div class="radio-label-title">⚡ Electrical</div>
+                                <div class="radio-label-desc">Power outage, sparking, burning smell, no lights</div>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Suburb -->
+                <div class="form-group">
+                    <label for="suburb">Your Suburb <span class="required">*</span></label>
+                    <select id="suburb" name="suburb" required>
+                        <option value="">Select your suburb</option>
+                        <option value="cranbourne">Cranbourne</option>
+                        <option value="cranbourne-east">Cranbourne East</option>
+                        <option value="cranbourne-north">Cranbourne North</option>
+                        <option value="cranbourne-south">Cranbourne South</option>
+                        <option value="cranbourne-west">Cranbourne West</option>
+                        <option value="clyde">Clyde</option>
+                        <option value="clyde-north">Clyde North</option>
+                        <option value="pakenham">Pakenham</option>
+                        <option value="pakenham-upper">Pakenham Upper</option>
+                        <option value="pakenham-south">Pakenham South</option>
+                        <option value="lyndhurst">Lyndhurst</option>
+                        <option value="narre-warren-south">Narre Warren South</option>
+                        <option value="officer">Officer</option>
+                        <option value="berwick">Berwick</option>
+                    </select>
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-group">
+                    <label for="phone">Your Phone Number <span class="required">*</span></label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="04XX XXX XXX" 
+                        required
+                        pattern="[0-9\s\+\-\(\)]+"
+                    >
+                    <small style="color: #666; font-size: 13px;">We'll call this number within 5 minutes to confirm</small>
+                </div>
+
+                <!-- Name -->
+                <div class="form-group">
+                    <label for="name">Your Name <span class="required">*</span></label>
+                    <input 
+                        type="text" 
+                        id="name" 
+                        name="name" 
+                        placeholder="Enter your name" 
+                        required
+                    >
+                </div>
+
+                <!-- Brief Description -->
+                <div class="form-group">
+                    <label for="description">Brief Description of the Problem <span class="required">*</span></label>
+                    <textarea 
+                        id="description" 
+                        name="description" 
+                        placeholder="e.g., 'Toilet completely blocked and overflowing' or 'All power out, no lights working'"
+                        required
+                    ></textarea>
+                </div>
+
+                <!-- Urgency -->
+                <div class="form-group">
+                    <label for="urgency">How Urgent Is This? <span class="required">*</span></label>
+                    <select id="urgency" name="urgency" required>
+                        <option value="">Select urgency level</option>
+                        <option value="immediate">Immediate - Need help NOW</option>
+                        <option value="today">Today - Need help within 2-4 hours</option>
+                        <option value="this-week">This Week - Can wait 1-3 days</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    📞 SUBMIT - We'll Call You in 5 Minutes
+                </button>
+
+                <p class="privacy-note">
+                    By submitting, you agree to be contacted by phone. We verify all requests before connecting you with a licensed tradesperson. No obligation, no hidden fees.
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Benefits Section -->
+    <section class="benefits">
+        <div class="benefits-container">
+            <h2>Why Choose Sorted Today?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h3>Fast Response</h3>
+                    <p>We call you back within 5 minutes to verify your emergency and connect you with a nearby tradesperson.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">✓</div>
+                    <h3>Licensed & Verified</h3>
+                    <p>All our tradies are licensed, insured, and personally vetted. No cowboys, only professionals.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>No Hidden Fees</h3>
+                    <p>Transparent pricing discussed upfront. No booking fees or platform charges to you.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3>One Tradie, No Auction</h3>
+                    <p>We connect you with ONE qualified professional who's ready to help, not 5 people calling you.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">📍</div>
+                    <h3>Local to You</h3>
+                    <p>Serving South East Melbourne only. Your tradie is nearby and can respond quickly.</p>
+                </div>
+
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛡️</div>
+                    <h3>Quality Guaranteed</h3>
+                    <p>We follow up after every job. Poor service? We'll make it right or refund your call-out fee.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="trust-container">
+            <h2>Real Emergencies, Real Help</h2>
+            <p style="color: #666; margin-bottom: 30px; font-size: 18px;">
+                We only connect you with tradies who are ready to help <strong>right now</strong>. 
+                No waiting days for quotes. No price shopping competition. 
+                Just fast, professional emergency service when you need it most.
+            </p>
+            
+            <div class="trust-badges">
+                <div class="trust-badge">
+                    <div class="trust-badge-icon">🏆</div>
+                    <div class="trust-badge-text">Licensed Professionals</div>
+                </div>
+                <div class="trust-badge">
+                    <div class="trust-badge-icon">⭐</div>
+                    <div class="trust-badge-text">Quality Verified</div>
+                </div>
+                <div class="trust-badge">
+                    <div class="trust-badge-icon">🚀</div>
+                    <div class="trust-badge-text">Fast Response</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <h3>Sorted Today</h3>
+            <p>Emergency Plumbing & Electrical Services</p>
+            <p class="footer-areas">
+                <strong>Service Areas:</strong> Cranbourne, Cranbourne East, Cranbourne North, Cranbourne South, 
+                Cranbourne West, Clyde, Clyde North, Pakenham, Pakenham Upper, Pakenham South, 
+                Lyndhurst, Narre Warren South, Officer, Berwick
+            </p>
+            <p style="margin-top: 20px; font-size: 14px; opacity: 0.7;">
+                © 2025 Sorted Today. ABN: XX XXX XXX XXX (Update with actual ABN)
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Form Submission Handler
+        document.getElementById('emergencyForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = {
+                emergencyType: document.querySelector('input[name="emergencyType"]:checked').value,
+                suburb: document.getElementById('suburb').value,
+                phone: document.getElementById('phone').value,
+                name: document.getElementById('name').value,
+                description: document.getElementById('description').value,
+                urgency: document.getElementById('urgency').value,
+                timestamp: new Date().toISOString(),
+                source: 'landing_page'
+            };
+
+            // Log to console (in production, this would go to your backend)
+            console.log('Emergency Request Submitted:', formData);
+
+            // Show success message
+            document.getElementById('successMessage').classList.add('show');
+            
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ 
+                behavior: 'smooth', 
+                block: 'nearest' 
+            });
+
+            // In production, you would:
+            // 1. Send this to your backend API
+            // 2. Store in database
+            // 3. Trigger SMS/call to you for manual verification
+            // 4. Maybe use Twilio to auto-call the customer
+            
+            // Example API call (uncomment when backend is ready):
+            /*
+            fetch('https://api.sortedtoday.com.au/emergency-request', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(formData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                console.log('Success:', data);
+                // Show success message, maybe redirect
+            })
+            .catch((error) => {
+                console.error('Error:', error);
+                alert('Something went wrong. Please call us directly at 04XX XXX XXX');
+            });
+            */
+
+            // Reset form after 3 seconds
+            setTimeout(() => {
+                this.reset();
+                document.getElementById('successMessage').classList.remove('show');
+            }, 3000);
+        });
+
+        // Phone number formatting (Australian mobile)
+        document.getElementById('phone').addEventListener('input', function(e) {
+            let value = e.target.value.replace(/\s/g, '');
+            
+            // Basic Australian mobile format: 04XX XXX XXX
+            if (value.length > 0 && !value.startsWith('0')) {
+                value = '0' + value;
+            }
+            
+            if (value.length > 4 && value.length <= 7) {
+                value = value.slice(0, 4) + ' ' + value.slice(4);
+            } else if (value.length > 7) {
+                value = value.slice(0, 4) + ' ' + value.slice(4, 7) + ' ' + value.slice(7, 10);
+            }
+            
+            e.target.value = value;
+        });
+
+        // Track which emergency type is most popular (analytics)
+        document.querySelectorAll('input[name="emergencyType"]').forEach(radio => {
+            radio.addEventListener('change', function() {
+                console.log('Emergency type selected:', this.value);
+                // In production, send to analytics (Google Analytics, Mixpanel, etc.)
+            });
+        });
+    </script>
+</body>
+</html>

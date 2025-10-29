@@ -1,0 +1,11 @@
+Flask==3.0.0
+flask-cors==4.0.0
+gunicorn==21.2.0
+python-dotenv==1.0.0
+
+# Optional - uncomment if you add Twilio SMS alerts
+# twilio==8.10.0
+
+# Optional - uncomment if you add Google Sheets integration
+# gspread==5.12.0
+# oauth2client==4.1.3
